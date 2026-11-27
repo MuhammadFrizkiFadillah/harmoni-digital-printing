@@ -1,4 +1,4 @@
-# HARMONI DIGITAL PRINTING 📱
+# HARMONI DIGITAL PRINTING
 
 ## Deskripsi Aplikasi
 
@@ -8,7 +8,7 @@ Aplikasi ini dikembangkan sebagai project Ujian Tengah Semester (UTS) mata kulia
 
 ---
 
-## Fitur Aplikasi ✨
+## Fitur Aplikasi 
 
 - Splash Screen
 - Login
@@ -24,7 +24,7 @@ Aplikasi ini dikembangkan sebagai project Ujian Tengah Semester (UTS) mata kulia
 
 ---
 
-## Teknologi dan Library 🛠️
+## Teknologi dan Library 
 
 - Flutter – Framework pengembangan aplikasi mobile.
 - Dart – Bahasa pemrograman yang digunakan.
@@ -36,7 +36,7 @@ Aplikasi ini dikembangkan sebagai project Ujian Tengah Semester (UTS) mata kulia
 
 ---
 
-## Screenshots Aplikasi 📸
+## Screenshots Aplikasi 
 
 ### 1. Splash Screen
 
@@ -80,7 +80,7 @@ Aplikasi ini dikembangkan sebagai project Ujian Tengah Semester (UTS) mata kulia
 
 ![About - Bagian Bawah](screenshoots/about3.jpg)
 
-## 👨‍💻 Developer
+## Developer
 
 **Nama:** Muhammad Frizki Fadillah
 
@@ -90,7 +90,7 @@ Aplikasi ini dikembangkan sebagai project Ujian Tengah Semester (UTS) mata kulia
 
 ---
 
-## 🚀 Cara Menjalankan Aplikasi
+## Cara Menjalankan Aplikasi
 
 ### 1. Clone Repository
 
@@ -118,6 +118,6 @@ flutter run
 
 ---
 
-## 📄 Lisensi
+## Lisensi
 
 Project ini dibuat untuk memenuhi tugas Ujian Tengah Semester (UTS) mata kuliah Pemrograman Mobile 2.
